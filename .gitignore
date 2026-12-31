@@ -2,3 +2,4 @@
 !.env.example
 .vercel
 history.json
+/public/

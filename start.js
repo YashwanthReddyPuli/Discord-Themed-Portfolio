@@ -1,3 +1,4 @@
+import './frontend.js'
 import fs from 'node:fs'
 import http from 'node:http'
 import {randomBytes,createHash} from 'node:crypto'
