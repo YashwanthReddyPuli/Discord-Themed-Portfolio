@@ -1,0 +1,1 @@
+{"name":"pluto-live","private":true,"type":"module","scripts":{"start":"node start.js"},"engines":{"node":">=22"}}
